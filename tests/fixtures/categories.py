@@ -10,3 +10,4 @@ def published_category(mixer: Mixer):
 @pytest.fixture
 def another_category(mixer: Mixer):
     return mixer.blend("blog.Category", is_published=True)
+

@@ -61,3 +61,4 @@ class PostModelAdapter(StudentModelAdapter):
             return "title"
         else:
             return self.title.replace("\n", "")
+

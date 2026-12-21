@@ -135,3 +135,4 @@ class DeleteTester(BaseTester):
         response = submitter.test_submit(url=delete_url, data={})
         deleted = qs.filter(id=item_to_delete_adapter.id).first() is None
         return deleted, response
+

@@ -19,3 +19,4 @@ class Migration(migrations.Migration):
             field=models.BooleanField(default=True, help_text='Снимите галочку, чтобы скрыть публикацию.', verbose_name='Опубликовано'),
         ),
     ]
+

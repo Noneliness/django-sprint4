@@ -30,3 +30,4 @@ def comment_to_a_post(
     post_field_name = CommentModelAdapter(CommentModel).post.field.name
     mixer_kwargs = {post_field_name: post_with_published_location}
     return mixer.blend(f"blog.{comment_model_name}", **mixer_kwargs)
+

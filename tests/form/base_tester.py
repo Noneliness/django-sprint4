@@ -36,3 +36,4 @@ class BaseTester(ABC):
             assert model_cls is item_adapter.item_cls
         self._model_cls = model_cls
         self._item_adapter = item_adapter
+

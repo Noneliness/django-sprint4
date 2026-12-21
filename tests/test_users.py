@@ -236,3 +236,4 @@ def get_extra_urls(
         if x.get("href") not in ignore_urls
     ]
     return diff_urls
+

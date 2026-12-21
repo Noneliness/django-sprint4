@@ -79,3 +79,4 @@ def CommentModelAdapter(CommentModel: type) -> CommentModelAdapterT:
         getattr(_comment_model_cls_adapter, field)
 
     return _CommentModelAdapter
+

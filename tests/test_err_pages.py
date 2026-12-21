@@ -122,3 +122,4 @@ def test_custom_err_handlers(client, user_client):
     )
 
     settings.DEBUG = debug
+

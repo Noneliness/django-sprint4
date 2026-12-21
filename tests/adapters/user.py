@@ -12,3 +12,4 @@ class UserModelAdapter(ModelAdapter):
             return "last_name"
         else:
             return self.last_name.replace("\n", "")
+

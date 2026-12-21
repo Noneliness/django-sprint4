@@ -12,3 +12,4 @@ def published_locations(mixer: Mixer):
 @pytest.fixture
 def published_location(mixer: Mixer):
     return mixer.blend("blog.Location", is_published=True)
+

@@ -9,3 +9,4 @@
 Перед запуском выполните `python blogicum/manage.py migrate`. При желании загрузите фикстуры: `python blogicum/manage.py loaddata db.json`. Запуск проекта: `python blogicum/manage.py runserver`.
 
 Команда `python -m pytest` запускает тесты третьей части; они должны пройти после выполнения текущего задания.
+

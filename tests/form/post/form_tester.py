@@ -47,3 +47,4 @@ class PostFormTester(BaseFormTester):
             ),
         }
         return files
+

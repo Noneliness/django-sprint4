@@ -76,3 +76,4 @@ class StudentModelAdapter(ModelAdapter):
     @abstractmethod
     def displayed_field_name_or_value(self):
         ...
+

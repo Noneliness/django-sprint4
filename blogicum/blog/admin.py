@@ -55,3 +55,4 @@ class LocationAdmin(admin.ModelAdmin):
 
 
 admin.site.unregister(Group)
+

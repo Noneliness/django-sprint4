@@ -43,3 +43,4 @@ class ModelAdapter(ABC):
             return self
         else:
             return self.__class__(self._item_or_cls.__class__)
+

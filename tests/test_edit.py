@@ -58,3 +58,4 @@ def _test_edit(
     return tester.test_edit_item(
         updated_form, qs=ItemModel.objects.all(), item_adapter=item_adapter
     )
+

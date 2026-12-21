@@ -56,3 +56,4 @@ def get_url_display_names(
         url = link_tags[i].get("href")
         result[url] = get_url_template(url)
     return result
+

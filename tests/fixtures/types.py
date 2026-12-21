@@ -5,3 +5,4 @@ from adapters.user import UserModelAdapter
 
 CommentModelAdapterT = TypeVar("CommentModelAdapterT", bound=type)
 ModelAdapterT = Union[CommentModelAdapterT, PostModelAdapter, UserModelAdapter]
+
