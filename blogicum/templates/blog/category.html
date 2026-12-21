@@ -9,7 +9,8 @@
     <article class="mb-5">  
       {% include "includes/post_card.html" %}
     </article>   
-  {% endfor %}
+  {% empty %}
+  <p>В этой категории пока нет публикаций.</p>
+{% endfor %}
   {% include "includes/paginator.html" %}
 {% endblock %}
-
